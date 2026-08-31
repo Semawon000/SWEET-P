@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>For My Baby ❤️</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3, #ffb199);
+      color: white;
+      overflow-x: hidden;
+    }
+
+    /* Floating hearts */
+    .hearts {
+      position: fixed;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -50px;
+      font-size: 25px;
+      animation: float 8s linear infinite;
+      opacity: 0.7;
+    }
+
+    .heart:nth-child(1) {
+      left: 5%;
+      animation-delay: 0s;
+    }
+
+    .heart:nth-child(2) {
+      left: 20%;
+      animation-delay: 2s;
+    }
+
+    .heart:nth-child(3) {
+      left: 40%;
+      animation-delay: 4s;
+    }
+
+    .heart:nth-child(4) {
+      left: 60%;
+      animation-delay: 1s;
+    }
+
+    .heart:nth-child(5) {
+      left: 80%;
+      animation-delay: 3s;
+    }
+
+    .heart:nth-child(6) {
+      left: 95%;
+      animation-delay: 5s;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+      }
+
+      20% {
+        opacity: 0.8;
+      }
+
+      100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Main container */
+    .container {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      min-height: 100vh;
+      padding: 40px 18px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Opening screen */
+    .opening {
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .opening-heart {
+      font-size: 70px;
+      animation: heartbeat 1.5s infinite;
+      margin-bottom: 20px;
+    }
+
+    @keyframes heartbeat {
+      0%, 100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.18);
+      }
+    }
+
+    .opening h1 {
+      font-size: 38px;
+      margin-bottom: 12px;
+    }
+
+    .opening p {
+      font-size: 18px;
+      margin-bottom: 30px;
+      opacity: 0.9;
+    }
+
+    button {
+      border: none;
+      padding: 16px 28px;
+      border-radius: 50px;
+      background: white;
+      color: #ff4f79;
+      font-size: 17px;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      transform: scale(1.06);
+    }
+
+    button:active {
+      transform: scale(0.96);
+    }
+
+    /* Letter */
+    .letter {
+      display: none;
+      width: 100%;
+      max-width: 700px;
+      background: rgba(255,255,255,0.18);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 28px;
+      padding: 35px 25px;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.2);
+      animation: letterAppear 1s ease;
+    }
+
+    @keyframes letterAppear {
+      from {
+        opacity: 0;
+        transform: translateY(40px) scale(0.95);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    .letter-title {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 30px;
+    }
+
+    .letter-content {
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .letter-content p {
+      margin-bottom: 24px;
+    }
+
+    .final {
+      text-align: center;
+      font-size: 25px;
+      font-weight: 700;
+      margin-top: 30px;
+      line-height: 1.6;
+    }
+
+    .signature {
+      text-align: center;
+      margin-top: 25px;
+      font-size: 18px;
+      font-style: italic;
+      opacity: 0.9;
+    }
+
+    /* Mobile */
+    @media (max-width: 600px) {
+      .opening h1 {
+        font-size: 31px;
+      }
+
+      .opening-heart {
+        font-size: 60px;
+      }
+
+      .letter {
+        padding: 30px 20px;
+      }
+
+      .letter-title {
+        font-size: 29px;
+      }
+
+      .letter-content {
+        font-size: 17px;
+        line-height: 1.75;
+      }
+
+      .final {
+        font-size: 22px;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+
+      to {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Floating hearts -->
+  <div class="hearts">
+    <div class="heart">❤️</div>
+    <div class="heart">💕</div>
+    <div class="heart">🥹</div>
+    <div class="heart">❤️</div>
+    <div class="heart">💗</div>
+    <div class="heart">🫂</div>
+  </div>
+
+
+  <div class="container">
+
+    <!-- Opening -->
+    <div class="opening" id="opening">
+
+      <div class="opening-heart">❤️</div>
+
+      <h1>For My Baby 🥹</h1>
+
+      <p>
+        I have something I really want you to read...
+      </p>
+
+      <button onclick="openLetter()">
+        Open My Heart ❤️
+      </button>
+
+    </div>
+
+
+    <!-- Love Letter -->
+    <div class="letter" id="letter">
+
+      <div class="letter-title">
+        Baby 😩❤️
+      </div>
+
+      <div class="letter-content">
+
+        <p>
+          I miss you abeg. Like, I genuinely miss you so much and sometimes
+          I just wish you were here with me. I miss talking to you, seeing
+          your face, hearing your voice and even those little random moments
+          we have together. It’s crazy how someone can be far away and still
+          be on your mind almost all the time 🥹❤️
+        </p>
+
+        <p>
+          I honestly can’t wait to see you again. I’ve already imagined that
+          moment so many times 😂. Just seeing you in front of me again,
+          being able to sit with you, gist with you, laugh together and just
+          enjoy your presence without having to deal with distance.
+          I feel like I’m going to be smiling like an idiot when I finally
+          see you 😭❤️
+        </p>
+
+        <p>
+          Sometimes talking to you on the phone is enough to make me happy,
+          but I won’t lie, it’s not the same as having you beside me.
+          I miss your presence, your smile, your little attitudes 😂,
+          everything. I just want to spend proper time with you again.
+        </p>
+
+        <p>
+          I don’t know when exactly we’ll get to see each other, but I’m
+          really looking forward to it. And when that day finally comes,
+          just know I’m going to enjoy every single moment with you because
+          I’ve missed you way too much 🥺❤️
+        </p>
+
+      </div>
+
+      <div class="final">
+        I love you, baby. ❤️<br>
+        And I really, really can’t wait to see you again. ❤️🫂
+      </div>
+
+      <div class="signature">
+        — With all my heart, Sewedo ❤️
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script>
+
+    function openLetter() {
+
+      document.getElementById("opening").style.display = "none";
+
+      document.getElementById("letter").style.display = "block";
+
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+
+    }
+
+  </script>
+
+</body>
+</html>
